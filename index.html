@@ -4,7 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Vinit Raj Soni · AI Engineer &amp; Full-Stack Developer</title>
+  <title>Vinit Raj Soni · Software, Python, AI &amp; Automation Engineer</title>
+  <meta name="description"
+    content="Portfolio of Vinit Raj Soni — Python & FastAPI developer building AI/RAG systems, PostgreSQL backends, and n8n/Make.com workflow automations. Open to fresher jobs & internships across India.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap"
@@ -63,7 +65,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font: 400 1.05rem/1.65 var(--body)
+      font: 400 .95rem/1.6 var(--body)
     }
 
     a {
@@ -86,6 +88,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: .8rem 1.2rem;
       padding: 1.2rem 0
     }
 
@@ -93,15 +97,44 @@
       font: 800 1.1rem var(--display)
     }
 
-    nav div a {
-      margin-left: 1.4rem;
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .5rem 1.3rem
+    }
+
+    .nav-links a {
       text-decoration: none;
       color: var(--muted);
       font-weight: 500
     }
 
-    nav div a:hover {
+    .nav-links a:hover {
       color: var(--ink)
+    }
+
+    .nav-links a.nav-resume {
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: .25rem .85rem;
+      font-size: .92rem
+    }
+
+    .nav-links a.nav-resume:hover {
+      background: var(--accent);
+      color: #fff
+    }
+
+    :root[data-theme="dark"] .nav-links a.nav-resume:hover {
+      color: #0e1a2e
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root:not([data-theme="light"]) .nav-links a.nav-resume:hover {
+        color: #0e1a2e
+      }
     }
 
     /* hero */
@@ -124,17 +157,17 @@
     }
 
     h1 {
-      font: 800 clamp(2.8rem, 9vw, 6.6rem)/.98 var(--display);
-      letter-spacing: -.035em;
-      margin: 0 0 1.5rem;
-      max-width: 12ch
+      font: 800 clamp(2rem, 5.4vw, 3.8rem)/1.05 var(--display);
+      letter-spacing: -.03em;
+      margin: 0 0 1.1rem;
+      max-width: 18ch
     }
 
     .role {
-      font: 500 clamp(1.1rem, 2.4vw, 1.5rem)/1.4 var(--display);
+      font: 500 clamp(1rem, 1.8vw, 1.2rem)/1.45 var(--display);
       color: var(--muted);
-      min-height: 2.1em;
-      margin: 0 0 2rem
+      min-height: 2.2em;
+      margin: 0 0 1.8rem
     }
 
     .role span {
@@ -158,8 +191,9 @@
 
     .btn {
       display: inline-block;
-      padding: .8rem 1.4rem;
+      padding: .68rem 1.25rem;
       border-radius: 999px;
+      font-size: .94rem;
       font-weight: 500;
       text-decoration: none;
       border: 2px solid var(--ink);
@@ -188,15 +222,16 @@
 
     .stats {
       display: flex;
-      gap: 2.5rem;
+      gap: 2.2rem;
       flex-wrap: wrap;
-      margin-top: 3rem;
+      margin-top: 2.6rem;
+      font-size: .92rem;
       color: var(--muted)
     }
 
     .stats b {
       display: block;
-      font: 800 2rem var(--display);
+      font: 800 1.35rem var(--display);
       color: var(--ink)
     }
 
@@ -206,9 +241,9 @@
     }
 
     h2 {
-      font: 800 clamp(1.8rem, 4vw, 2.6rem)/1.1 var(--display);
+      font: 800 clamp(1.45rem, 3.2vw, 2.1rem)/1.15 var(--display);
       letter-spacing: -.02em;
-      margin: 0 0 2rem
+      margin: 0 0 1.6rem
     }
 
     .about {
@@ -265,7 +300,7 @@
     }
 
     .proj h3 {
-      font: 800 clamp(1.3rem, 3vw, 1.9rem) var(--display);
+      font: 800 clamp(1.12rem, 2.2vw, 1.45rem) var(--display);
       margin: 0;
       letter-spacing: -.01em;
       transition: color .2s
@@ -337,14 +372,25 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 999px;
-      padding: .2rem .8rem;
-      font-size: .9rem
+      padding: .18rem .72rem;
+      font-size: .84rem
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .5rem 1.2rem
     }
 
     .links a {
-      margin-right: 1.2rem;
       font-weight: 500;
       color: var(--accent)
+    }
+
+    .links .note {
+      font-size: .9rem;
+      color: var(--muted)
     }
 
     .result {
@@ -355,9 +401,10 @@
     }
 
     .result b {
-      font: 800 2rem var(--display);
+      font: 800 1.4rem var(--display);
       color: var(--accent2);
-      display: block
+      display: block;
+      margin-bottom: .25rem
     }
 
     /* skills */
@@ -376,35 +423,6 @@
       margin: 0 0 .8rem
     }
 
-    .bar {
-      margin-bottom: .8rem;
-      font-size: .95rem
-    }
-
-    .bar i {
-      display: block;
-      height: 6px;
-      border-radius: 3px;
-      background: var(--line);
-      margin-top: .3rem;
-      overflow: hidden
-    }
-
-    .bar i::after {
-      content: "";
-      display: block;
-      height: 100%;
-      width: var(--v);
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
-      transform-origin: left;
-      transform: scaleX(0);
-      transition: transform 1s ease
-    }
-
-    .in-view .bar i::after {
-      transform: scaleX(1)
-    }
-
     .job {
       display: grid;
       grid-template-columns: 11rem 1fr;
@@ -418,7 +436,7 @@
     }
 
     .job h3 {
-      font: 800 1.3rem var(--display);
+      font: 800 1.15rem var(--display);
       margin: 0
     }
 
@@ -449,10 +467,10 @@
     }
 
     .contact a.big {
-      font: 800 clamp(1.6rem, 6vw, 3.6rem)/1.1 var(--display);
+      font: 800 clamp(1.35rem, 4.5vw, 2.6rem)/1.15 var(--display);
       letter-spacing: -.03em;
       text-decoration: none;
-      border-bottom: 4px solid var(--accent)
+      border-bottom: 3px solid var(--accent)
     }
 
     .contact a.big:hover {
@@ -472,10 +490,6 @@
       .job {
         grid-template-columns: 1fr
       }
-
-      nav div a:nth-child(n+4) {
-        display: none
-      }
     }
 
     @media (prefers-reduced-motion:reduce) {
@@ -484,8 +498,9 @@
         transition: none !important
       }
 
-      .bar i::after {
-        transform: scaleX(1)
+      .role span {
+        border-right: none;
+        padding-right: 0
       }
     }
   </style>
@@ -494,22 +509,24 @@
 <body>
   <header class="wrap">
     <nav><b>Vinit Raj Soni</b>
-      <div><a href="#about">About</a><a href="#exp">Experience</a><a href="#work">Projects</a><a
-          href="#skills">Skills</a><a href="#contact">Contact</a></div>
+      <div class="nav-links"><a href="#about">About</a><a href="#exp">Experience</a><a href="#work">Projects</a><a
+          href="#skills">Skills</a><a href="#contact">Contact</a><a class="nav-resume"
+          href="./Vinit_Raj_Soni_Resume.pdf" target="_blank" rel="noopener">Resume</a></div>
     </nav>
   </header>
 
   <main>
     <div class="hero" id="hero">
       <div class="wrap">
-        <h1>I build AI products people can actually use.</h1>
-        <p class="role" aria-live="off">I’m Vinit Raj Soni, a <span id="typed"></span></p>
-        <div class="btns"><a class="btn primary" href="#work">See my projects</a><a class="btn" href="#contact">Get in
-            touch</a></div>
+        <h1>I build Python backends, AI apps &amp; automations.</h1>
+        <p class="role" aria-live="off">I’m Vinit Raj Soni, a <span id="typed">Python &amp; FastAPI developer.</span></p>
+        <div class="btns"><a class="btn primary" href="#work">See my projects</a><a class="btn"
+            href="./Vinit_Raj_Soni_Resume.pdf" target="_blank" rel="noopener">Download Resume</a><a class="btn"
+            href="#contact">Get in touch</a></div>
         <div class="stats">
-          <div><b>2</b>AI internships</div>
-          <div><b>5</b>projects built</div>
-          <div><b>8.58</b>CGPA, B.Tech CSE (AI &amp; ML)</div>
+          <div><b>Python · FastAPI</b>PostgreSQL, React &amp; REST APIs</div>
+          <div><b>AI &amp; Automation</b>LangChain, RAG, n8n &amp; Make.com</div>
+          <div><b>8.58 CGPA</b>B.Tech CSE (AI &amp; ML), VIT-AP (2025)</div>
         </div>
       </div>
     </div>
@@ -518,17 +535,20 @@
       <div class="wrap about">
         <div>
           <h2>About me</h2>
-          <p>I’m a recent Computer Science graduate (AI &amp; ML) from VIT-AP University. I specialize in LLMs, RAG
-            chatbots and full-stack web apps, and I like turning machine learning ideas into things that work: chatbots
-            that answer real questions, and vision systems that react in real time.</p>
-          <p>During my AI internship at Sensegrass, I built retrieval workflows with FAISS and ChromaDB and tested them
-            for relevance and answer quality. I’m now looking for a team where I can keep building and learning fast.
-          </p>
+          <p>I’m a Computer Science graduate (AI &amp; ML) from VIT-AP University focused on Python backend development,
+            AI applications, and workflow automation. I enjoy turning complex manual processes into reliable
+            software—from FastAPI + PostgreSQL booking backends and RAG assistants to automated LLM and business
+            workflows.</p>
+          <p>During my full-time AI internship at Sensegrass, I built a multilingual LangChain + Gemini chatbot and
+            implemented FAISS/ChromaDB retrieval pipelines evaluated for relevance and answer quality. Outside of RAG
+            systems, I build Telegram bot backends, hybrid local/cloud LLM routing in n8n, Make.com integrations, and
+            real-time OpenCV computer vision pipelines.</p>
         </div>
         <ul class="facts">
-          <li>Education <small>B.Tech CSE (AI &amp; ML), VIT-AP, 2021–2025</small></li>
-          <li>Experience <small>AI Intern, Sensegrass, Jun–Jul 2025</small></li>
-          <li>Looking for <small>Full-time AI engineer and full-stack roles</small></li>
+          <li>Education <small>B.Tech CSE (AI &amp; ML), VIT-AP, 2021–2025 (8.58 CGPA)</small></li>
+          <li>Experience <small>AI Intern (Full-Time), Sensegrass · Jun–Jul 2025</small></li>
+          <li>Target Roles <small>Software, Python, AI &amp; Automation — Fresher Jobs &amp; Internships</small></li>
+          <li>Location <small>Open to work anywhere in India (Onsite, Hybrid, or Remote)</small></li>
         </ul>
       </div>
     </section>
@@ -538,36 +558,17 @@
         <h2>Experience</h2>
         <div class="job">
           <div>
-            <h3>2026</h3><small>Apr 2026</small>
-          </div>
-          <div>
-            <h3>AI Engineer Intern, Spearmint Technologies</h3>
-            <ul class="pts">
-              <li>Built n8n workflows that connect local LLMs (LM Studio, Ollama) and APIs for automated Q&amp;A.</li>
-              <li>Developed a Telegram bot with routing, filtering and a secure ngrok setup.</li>
-              <li>Added task routing (local model vs API), debugged JavaScript workflows and explored AI image and video
-                models.</li>
-            </ul>
-            <ul class="chips">
-              <li>n8n</li>
-              <li>Ollama</li>
-              <li>LM Studio</li>
-              <li>Telegram Bot API</li>
-              <li>ngrok</li>
-            </ul>
-          </div>
-        </div>
-        <div class="job">
-          <div>
             <h3>2025</h3><small>Jun – Jul 2025</small>
           </div>
           <div>
-            <h3>AI Intern (Full-Time), Sensegrass</h3>
+            <h3>AI Intern (Full-Time), Sensegrass (Senselink Technology Pvt. Ltd.)</h3>
             <ul class="pts">
-              <li>Developed a multilingual AI chatbot with LangChain and Gemini, connected to REST APIs for real-time
-                answers.</li>
-              <li>Built retrieval workflows (RAG) with FAISS and ChromaDB and tested them for relevance and answer
-                quality.</li>
+              <li>Developed a multilingual AI chatbot with Python, LangChain, and Gemini, integrated with REST APIs for
+                real-time responses.</li>
+              <li>Built vector-based retrieval workflows (RAG) using FAISS and ChromaDB, evaluating retrieval approaches
+                for relevance and answer quality.</li>
+              <li>Contributed end-to-end across data processing, experimentation, implementation, testing, and
+                refinement.</li>
             </ul>
             <ul class="chips">
               <li>Python</li>
@@ -576,6 +577,7 @@
               <li>RAG</li>
               <li>FAISS</li>
               <li>ChromaDB</li>
+              <li>REST APIs</li>
             </ul>
           </div>
         </div>
@@ -589,7 +591,7 @@
             <button aria-expanded="true">
               <div>
                 <h3>Telegram Receptionist Bot</h3>
-                <span class="tag">Automated booking bot and FastAPI backend</span>
+                <span class="tag">Python, FastAPI, PostgreSQL &amp; Automated Booking Backend</span>
               </div>
               <span class="plus" aria-hidden="true">+</span>
             </button>
@@ -597,26 +599,29 @@
               <div>
                 <div class="in">
                   <div>
-                    <p>A 24/7 Telegram receptionist bot backed by FastAPI and a React owner dashboard. Customers can
-                      check services, book, reschedule or cancel appointments using inline buttons, while owners get
-                      booking alerts and Telegram OTP recovery.</p>
+                    <p>A 24/7 automated appointment booking system combining a Telegram bot, FastAPI REST backend,
+                      PostgreSQL database, and React owner dashboard. Engineered with persistent chat session state,
+                      database-backed slot validation to prevent conflicting bookings, HTTPS webhooks, instant owner
+                      alerts, and Telegram OTP account recovery.</p>
                     <ul class="chips">
                       <li>Python</li>
                       <li>FastAPI</li>
-                      <li>Telegram Bot API</li>
-                      <li>React</li>
-                      <li>SQLAlchemy</li>
                       <li>PostgreSQL</li>
+                      <li>SQLAlchemy</li>
+                      <li>React</li>
+                      <li>Telegram Bot API</li>
+                      <li>Webhooks</li>
                     </ul>
                     <div class="links">
                       <a href="https://t.me/vivvivvvibot" target="_blank" rel="noopener">Try on Telegram</a>
                       <a href="https://universal-receptionist.vercel.app/" target="_blank" rel="noopener">Live
                         dashboard</a>
+                      <span class="note">Private repo · Code walkthrough on request</span>
                     </div>
                   </div>
                   <div class="result">
-                    <b>End-to-end</b>Persistent Telegram chat sessions, HTTPS webhooks, slot validation and owner
-                    dashboard sync.
+                    <b>End-to-End</b>Stateful Telegram booking flows, PostgreSQL slot validation, HTTPS webhooks, and
+                    owner dashboard sync.
                   </div>
                 </div>
               </div>
@@ -624,122 +629,96 @@
           </article>
           <article class="proj" data-open="false"><button aria-expanded="false">
               <div>
-                <h3>Real Estate Chatbot</h3><span class="tag">LLM and RAG</span>
+                <h3>Real Estate RAG Chatbot</h3><span class="tag">Python, FastAPI, LangChain &amp; Semantic
+                  Retrieval</span>
               </div><span class="plus" aria-hidden="true">+</span>
             </button>
             <div class="detail">
               <div>
                 <div class="in">
                   <div>
-                    <p>An AI chatbot that answers property questions in plain language. It uses vector embeddings to
-                      match what people ask to the right listings, with property data merged from several Excel sources.
-                    </p>
+                    <p>An AI property assistant that answers natural-language listing questions via semantic vector
+                      retrieval. Built a Python and Pandas ingestion pipeline to clean and normalize multi-source
+                      property datasets, paired with LangChain + Gemini retrieval served through a FastAPI backend and
+                      React UI.</p>
                     <ul class="chips">
+                      <li>Python</li>
+                      <li>FastAPI</li>
                       <li>LangChain</li>
                       <li>Gemini</li>
                       <li>RAG</li>
+                      <li>Pandas</li>
                       <li>React</li>
-                      <li>FastAPI</li>
                     </ul>
+                    <!-- TODO: Replace GitHub profile link below with the exact Real Estate Chatbot repo URL -->
                     <div class="links"><a href="https://real-state-chatbot.vercel.app/" target="_blank"
-                        rel="noopener">Live demo</a></div>
+                        rel="noopener">Live demo</a><a href="https://github.com/vinitrajsoni" target="_blank"
+                        rel="noopener">GitHub</a></div>
                   </div>
-                  <div class="result"><b>Live</b>Try it yourself: ask it about properties.</div>
+                  <div class="result"><b>RAG + ETL</b>Normalized multi-source property datasets queried via vector
+                    embeddings.</div>
                 </div>
               </div>
             </div>
           </article>
           <article class="proj" data-open="false"><button aria-expanded="false">
               <div>
-                <h3>Jewellery Website</h3><span class="tag">Modern e-commerce frontend</span>
+                <h3>AI &amp; Business Workflow Automations</h3><span class="tag">n8n, Local LLMs, Make.com &amp;
+                  Webhook Routing</span>
               </div><span class="plus" aria-hidden="true">+</span>
             </button>
             <div class="detail">
               <div>
                 <div class="in">
                   <div>
-                    <p>A clean, responsive online store for jewellery shopping, built to look good and load fast on any
-                      screen.</p>
+                    <p>Automated Q&amp;A and operations workflows built across self-hosted n8n (run in Docker) and
+                      Make.com. Implemented task-based routing between local LLMs (Ollama, LM Studio) and cloud APIs,
+                      Telegram bot filtering with secure ngrok webhook tunneling, JavaScript workflow nodes, and
+                      Make.com
+                      scenarios automating spreadsheet and calendar sync.</p>
                     <ul class="chips">
-                      <li>React</li>
-                      <li>Tailwind</li>
-                      <li>Vercel</li>
+                      <li>n8n</li>
+                      <li>Make.com</li>
+                      <li>Ollama</li>
+                      <li>LM Studio</li>
+                      <li>JavaScript</li>
+                      <li>Telegram Bot API</li>
+                      <li>Docker (Containers)</li>
+                      <li>ngrok</li>
                     </ul>
-                    <div class="links"><a href="https://shopping-jewelleries.vercel.app/" target="_blank"
-                        rel="noopener">Live demo</a></div>
+                    <!-- TODO: Add a public GitHub repo with sanitized n8n workflow JSON exports & architecture README -->
+                    <div class="links"><a href="https://github.com/vinitrajsoni" target="_blank"
+                        rel="noopener">GitHub</a></div>
                   </div>
-                  <div class="result"><b>Live</b>Deployed and ready to browse.</div>
+                  <div class="result"><b>Automated</b>Hybrid local/cloud LLM routing plus automated worksheet &amp;
+                    calendar workflows.</div>
                 </div>
               </div>
             </div>
           </article>
           <article class="proj" data-open="false"><button aria-expanded="false">
               <div>
-                <h3>Auth Todo List App</h3><span class="tag">Full-stack with login</span>
+                <h3>Driver Drowsiness Detection</h3><span class="tag">Real-time Python &amp; computer vision</span>
               </div><span class="plus" aria-hidden="true">+</span>
             </button>
             <div class="detail">
               <div>
                 <div class="in">
                   <div>
-                    <p>A todo app where each person signs in and manages their own tasks, connected to a REST API.</p>
-                    <ul class="chips">
-                      <li>React</li>
-                      <li>Auth</li>
-                      <li>REST API</li>
-                    </ul>
-                    <div class="links"><a href="https://auth-todo-list-frontend-ten.vercel.app/" target="_blank"
-                        rel="noopener">Live demo</a></div>
-                  </div>
-                  <div class="result"><b>Full-stack</b>Frontend, authentication and API working together.</div>
-                </div>
-              </div>
-            </div>
-          </article>
-          <article class="proj" data-open="false"><button aria-expanded="false">
-              <div>
-                <h3>Driver Drowsiness Detection</h3><span class="tag">Real-time computer vision</span>
-              </div><span class="plus" aria-hidden="true">+</span>
-            </button>
-            <div class="detail">
-              <div>
-                <div class="in">
-                  <div>
-                    <p>Watches a driver’s face through a camera and flags fatigue as it happens, using eye and mouth
-                      measurements (EAR and MAR).</p>
+                    <p>Real-time camera-based fatigue monitoring pipeline using facial landmark geometry. Computes Eye
+                      Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR) across live video frames to detect drowsiness and
+                      trigger instant alertness warnings.</p>
                     <ul class="chips">
                       <li>Python</li>
                       <li>OpenCV</li>
                       <li>MediaPipe</li>
                       <li>NumPy</li>
                     </ul>
-                    <div class="links"></div>
+                    <!-- TODO: Replace GitHub profile link below with the exact Driver Drowsiness repo URL & add a demo video/GIF link -->
+                    <div class="links"><a href="https://github.com/vinitrajsoni" target="_blank"
+                        rel="noopener">GitHub</a></div>
                   </div>
-                  <div class="result"><b>Real time</b>Live fatigue monitoring from video.</div>
-                </div>
-              </div>
-            </div>
-          </article>
-          <article class="proj" data-open="false"><button aria-expanded="false">
-              <div>
-                <h3>Enhanced Spam Detection</h3><span class="tag">NLP and data science</span>
-              </div><span class="plus" aria-hidden="true">+</span>
-            </button>
-            <div class="detail">
-              <div>
-                <div class="in">
-                  <div>
-                    <p>A spam classifier with a full pipeline: cleaning, tokenization, lemmatization, TF-IDF features,
-                      training and evaluation.</p>
-                    <ul class="chips">
-                      <li>Scikit-learn</li>
-                      <li>TensorFlow</li>
-                      <li>NLTK</li>
-                      <li>Pandas</li>
-                    </ul>
-                    <div class="links"></div>
-                  </div>
-                  <div class="result"><b>98.31%</b>accuracy, checked with precision, recall and F1-score.</div>
+                  <div class="result"><b>Real time</b>Live EAR/MAR facial landmark monitoring from video frames.</div>
                 </div>
               </div>
             </div>
@@ -753,43 +732,46 @@
         <h2>Skills</h2>
         <div class="skills" id="skillgrid">
           <div>
-            <h3>Core</h3>
-            <ul class="chips">
-              <li>Chatbot development</li>
-              <li>Web applications</li>
-              <li>AI agents</li>
-              <li>Telegram bots</li>
-            </ul>
-          </div>
-          <div>
-            <h3>AI and ML</h3>
-            <ul class="chips">
-              <li>Machine learning</li>
-              <li>NLP</li>
-              <li>Transformers</li>
-              <li>LLMs</li>
-              <li>RAG</li>
-              <li>Prompt engineering</li>
-              <li>LangChain</li>
-              <li>FAISS</li>
-              <li>ChromaDB</li>
-              <li>OpenCV</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Tools</h3>
+            <h3>Python &amp; Backend</h3>
             <ul class="chips">
               <li>Python</li>
-              <li>JavaScript</li>
-              <li>SQL</li>
-              <li>React</li>
               <li>FastAPI</li>
-              <li>n8n</li>
-              <li>Make.com</li>
-              <li>VAPI</li>
-              <li>Bland AI</li>
+              <li>REST APIs</li>
+              <li>PostgreSQL</li>
+              <li>SQLAlchemy</li>
+              <li>SQL</li>
+              <li>JavaScript</li>
+              <li>React</li>
               <li>Git and GitHub</li>
-              <li>Docker</li>
+              <li>Docker (Containers)</li>
+            </ul>
+          </div>
+          <div>
+            <h3>AI, LLMs &amp; Vision</h3>
+            <ul class="chips">
+              <li>LangChain</li>
+              <li>RAG</li>
+              <li>LLMs &amp; Prompting</li>
+              <li>FAISS</li>
+              <li>ChromaDB</li>
+              <li>Ollama &amp; LM Studio</li>
+              <li>NLP</li>
+              <li>OpenCV</li>
+              <li>MediaPipe</li>
+              <li>Machine learning</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Automation &amp; Data</h3>
+            <ul class="chips">
+              <li>n8n</li>
+              <li>Make.com (Sheets &amp; Calendar)</li>
+              <li>Workflow Automation</li>
+              <li>API &amp; Webhook Routing</li>
+              <li>Telegram Bot API</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>ngrok</li>
             </ul>
           </div>
           <div>
@@ -799,7 +781,7 @@
                   rel="noopener">Generative AI with LLMs, Coursera</a></li>
               <li><a href="https://www.coursera.org/account/accomplishments/verify/38W1C4TB7N5U" target="_blank"
                   rel="noopener">Computer Vision and Image Processing, Coursera</a></li>
-              <li>MERN Full Stack Internship, Ethnus</li>
+              <li>MERN Full Stack Training, Ethnus</li>
             </ul>
           </div>
         </div>
@@ -809,25 +791,37 @@
     <section id="contact">
       <div class="wrap contact">
         <h2>Let’s work together</h2>
-        <p>Open to full-time roles, collaborations and interesting AI projects.</p>
+        <p>Open to fresher jobs &amp; internships in Software, Python, AI &amp; Automation Engineering — immediate
+          joiner,
+          open to work anywhere in India (Onsite, Hybrid, or Remote).</p>
         <a class="big" href="mailto:vinitrajsoni52@gmail.com">vinitrajsoni52@gmail.com</a>
         <div class="row"><a href="tel:+916377053411">+91 63770 53411</a><a
             href="https://www.linkedin.com/in/vinit-raj-soni/" target="_blank" rel="noopener">LinkedIn</a><a
-            href="https://github.com/vinitrajsoni" target="_blank" rel="noopener">GitHub</a></div>
+            href="https://github.com/vinitrajsoni" target="_blank" rel="noopener">GitHub</a><a
+            href="./Vinit_Raj_Soni_Resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a></div>
       </div>
     </section>
   </main>
   <footer class="wrap">© 2026 Vinit Raj Soni. Built by hand.</footer>
 
   <script>
-    // Typing effect
-    var roles = ["AI engineer.", "full-stack developer.", "RAG chatbot builder.", "computer vision tinkerer."], ri = 0, ci = 0, del = false, el = document.getElementById("typed");
+    // Typing effect (starts pre-filled so crawlers and no-JS renders never look blank)
+    var roles = [
+      "Python & FastAPI developer.",
+      "AI & RAG systems engineer.",
+      "workflow automation builder.",
+      "full-stack software developer."
+    ], ri = 0, ci = roles[0].length, del = true, el = document.getElementById("typed");
     function tick() {
-      var w = roles[ri]; ci += del ? -1 : 1; el.textContent = w.slice(0, ci);
-      var t = del ? 35 : 70; if (!del && ci === w.length) { del = true; t = 1400 } else if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; t = 300 }
+      var w = roles[ri];
+      ci += del ? -1 : 1;
+      el.textContent = w.slice(0, ci);
+      var t = del ? 35 : 70;
+      if (!del && ci === w.length) { del = true; t = 1400 }
+      else if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; t = 300 }
       setTimeout(tick, t)
     }
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = roles[0] } else { tick() }
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setTimeout(tick, 1400) }
     // Cursor glow in hero
     var hero = document.getElementById("hero");
     hero.addEventListener("pointermove", function (e) {
@@ -842,8 +836,6 @@
         if (!open) { p.dataset.open = "true"; b.setAttribute("aria-expanded", "true") }
       })
     });
-    // Skill bars animate once when visible
-    new IntersectionObserver(function (es, o) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in-view"); o.unobserve(e.target) } }) }, { threshold: .3 }).observe(document.getElementById("skillgrid"));
   </script>
 </body>
 
